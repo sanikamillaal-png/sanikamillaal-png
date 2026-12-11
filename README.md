@@ -1,7 +1,7 @@
-# Olá! Eu sou a Kamilla Araújo Leite 👋
+# Olá! Eu sou a Kamilla Araújo Leite 
 
 **Sanitarista** ·  Especialista em saúde da família e comunidade pela SES/DF- FEPECS, atualmente Residente do Programa de Residência Multiprofissional em **Vigilância em Saúde** (UnB/HUB)
-Atuo na **Sala de Situação de Saúde da Região de Saúde Norte do Distrito Federal** (NVEPI/DIRAPS – SES-DF) e na Sala de Situação de Saúde da Faculdade de Ciências da Saúde da UnB.
+Atuo na Sala de Situação de Saúde da Faculdade de Ciências da Saúde da UnB.
 
 Desenvolvo **painéis de monitoramento e ferramentas de apoio à decisão** em R Shiny, transformando dados dos sistemas de informação em saúde (SINAN, SIVEP-Gripe, SISREG, InfoSaúde-DF) e de fontes climáticas e ambientais em informação para a vigilância e a gestão.
 
