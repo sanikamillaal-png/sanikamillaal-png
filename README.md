@@ -41,7 +41,7 @@ Desenvolvo **painéis de monitoramento e ferramentas de apoio à decisão** em R
 | Repositório | Descrição |
 |---|---|
 | [painel-emergencias-climaticas-unb](https://github.com/sanikamillaal-png/painel-emergencias-climaticas-unb) | Alerta de emergências climáticas nas unidades da UnB (El Niño 2026–2027): calor, umidade, incêndios, qualidade do ar e tempestades, com matriz de risco e boletim |
-| [painel-clima-saude-cabo-verde](https://github.com/sanikamillaal-png/painel-clima-saude-cabo-verde) | Eventos climáticos com impacto na saúde nos 22 concelhos de Cabo Verde, com níveis operacionais, sargaço e índice de vulnerabilidade |
+
 
 ## 🏥 Gestão e serviços de saúde
 
