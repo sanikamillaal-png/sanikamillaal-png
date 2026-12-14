@@ -9,6 +9,12 @@ Desenvolvo **painéis de monitoramento e ferramentas de apoio à decisão** em R
 
 ---
 
+## 📚 Educação e capacitação
+
+| Repositório | Descrição |
+|---|---|
+| [aprender-ia-r-python-vigilancia](https://github.com/sanikamillaal-png/aprender-ia-r-python-vigilancia) | Plataforma de estudo gratuita para aprender IA, R e Python aplicados à vigilância e à epidemiologia: mais de 70 aulas curtas, uso seguro e ético da IA, painéis Shiny, automações, quiz com mais de 120 questões e cursos gratuitos com certificado · [acessar a plataforma](https://sanikamillaal-png.github.io/aprender-ia-r-python-vigilancia/) |
+
 ## 🦟 Arboviroses
 
 | Repositório | Descrição |
